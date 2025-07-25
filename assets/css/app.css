@@ -2,4 +2,26 @@
 @import "tailwindcss/components";
 @import "tailwindcss/utilities";
 
-/* This file is for your main application CSS */
+/* Pretendard-Regular Font Face Definition */
+@font-face {
+  font-family: "Pretendard-Regular";
+  src: url("https://fastly.jsdelivr.net/gh/Project-Noonnu/noonfonts_2107@1.1/Pretendard-Regular.woff")
+    format("woff");
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* 여기어때 Font Face Definition */
+@font-face {
+  font-family: "YEONGJUPunggiGinsengTTF";
+  src: url("https://fastly.jsdelivr.net/gh/projectnoonnu/noonfonts_2310@1.0/YEONGJUPunggiGinsengTTF.woff2")
+    format("woff2");
+  font-weight: normal;
+  font-style: normal;
+}
+
+/* Apply font globally */
+body {
+  font-family: "Pretendard-Regular", sans-serif;
+  @apply bg-white text-undp-text;
+}
