@@ -65,7 +65,7 @@ const Header = () => {
                   <div className="w-8 h-8 bg-undp-sky rounded-full flex items-center justify-center">
                     <User size={18} className="text-white" />
                   </div>
-                  <span className="font-medium">{user.nick_name}님</span>
+                  <span className="font-medium">{user.nickname}님</span>
                   <ChevronDown
                     size={16}
                     className={`transform transition-transform ${isDropdownOpen ? "rotate-180" : ""}`}
@@ -77,7 +77,7 @@ const Header = () => {
                     <div className="px-4 py-3 bg-undp-gray border-b border-gray-200">
                       <p className="text-sm text-gray-600">환영합니다</p>
                       <p className="font-medium text-undp-text">
-                        {user.nick_name}님
+                        {user.nickname}님
                       </p>
                     </div>
                     <Link
