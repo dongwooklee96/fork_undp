@@ -12,8 +12,8 @@ import {
 const Footer = () => {
   return (
     <footer className="bg-undp-dark-blue text-white">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+        <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
           {/* 브랜드 정보 */}
           <div className="col-span-1 md:col-span-2">
             <div className="flex items-center space-x-3 mb-4">
@@ -29,7 +29,7 @@ const Footer = () => {
                 </p>
               </div>
             </div>
-            <p className="text-white/80 mb-6 leading-relaxed text-sm">
+            <p className="text-white/80 mb-4 leading-relaxed text-sm">
               유엔개발계획(UNDP)의 데이터 분석 플랫폼으로, AI 기반 분석을 통해
               지속가능발전목표(SDGs) 달성을 위한 인사이트를 제공합니다.
             </p>
@@ -57,8 +57,8 @@ const Footer = () => {
 
           {/* 플랫폼 메뉴 */}
           <div>
-            <h6 className="text-lg font-semibold mb-4">플랫폼</h6>
-            <ul className="space-y-3">
+            <h6 className="text-lg font-semibold mb-3">플랫폼</h6>
+            <ul className="space-y-2">
               <li>
                 <a
                   href="/dashboard"
@@ -96,8 +96,8 @@ const Footer = () => {
 
           {/* 지원 */}
           <div>
-            <h6 className="text-lg font-semibold mb-4">지원</h6>
-            <ul className="space-y-3">
+            <h6 className="text-lg font-semibold mb-3">지원</h6>
+            <ul className="space-y-2">
               <li>
                 <a
                   href="/docs"
@@ -135,7 +135,7 @@ const Footer = () => {
         </div>
 
         {/* 하단 정보 */}
-        <div className="mt-12 pt-8 border-t border-white/10">
+        <div className="mt-6 pt-4 border-t border-white/10">
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
             <p className="text-white/60 text-sm">
               © 2025 UNDP Hackerton TEAM. All rights reserved.
