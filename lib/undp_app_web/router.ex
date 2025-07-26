@@ -33,14 +33,15 @@ defmodule UndpAppWeb.Router do
   scope "/", UndpAppWeb do
     pipe_through [:browser, :authenticated]
 
-    get "/dashboard", DashboardController, :dashboard
-    get "/projects", ProjectsController, :index
-    get "/analytics", AnalyticsController, :index
     get "/settings", SettingsController, :index
   end
 
   scope "/", UndpAppWeb do
     pipe_through [:browser, :auth_optional]
+
+    get "/dashboard", DashboardController, :dashboard
+    get "/projects", ProjectsController, :index
+    get "/analytics", AnalyticsController, :index
 
     get "/", PageController, :home
   end
