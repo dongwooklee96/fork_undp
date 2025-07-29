@@ -1,0 +1,4 @@
+pattern_type,pattern_name,description,count,percentage,total_investment,average_investment,severity
+text_inconsistency,텍스트 불일치,프로젝트 제목에 환경 키워드가 있지만 기후 마커가 0점,962,0.9,1150,1,보통
+investment_inconsistency,투자 불일치,높은 기후 마커에 비해 투자액이 매우 적음,19792,18.4,58836,2,높음
+excessive_markers,마커 과다 사용,모든 기후 마커를 최고점으로 설정한 의심스러운 패턴,8728,8.1,24221,2,높음

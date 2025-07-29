@@ -1,0 +1,31 @@
+{
+  "total_projects": 107404,
+  "total_investment": 182020,
+  "average_investment": 1,
+  "risk_distribution": {
+    "위험": {
+      "count": 0,
+      "percentage": 0.0,
+      "investment": 0,
+      "avg_investment": 0
+    },
+    "주의": {
+      "count": 8728,
+      "percentage": 8.1,
+      "investment": 24221,
+      "avg_investment": 2
+    },
+    "정상": {
+      "count": 98676,
+      "percentage": 91.9,
+      "investment": 157798,
+      "avg_investment": 1
+    }
+  },
+  "pattern_statistics": {
+    "text_inconsistency": 962,
+    "investment_inconsistency": 19792,
+    "excessive_markers": 8728
+  },
+  "generated_at": "2025-07-27 16:22:45"
+}

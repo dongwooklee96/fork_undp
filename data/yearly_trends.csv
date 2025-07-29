@@ -1,0 +1,6 @@
+year,total_projects,total_investment,high_risk_projects,medium_risk_projects,low_risk_projects,greenwashing_rate,average_investment,text_inconsistency_count,investment_inconsistency_count,excessive_markers_count
+2020,16118,25229,0,1283,14835,8.0,1,148,2968,1283
+2021,21600,39767,0,1711,19889,7.9,1,195,3969,1711
+2022,26720,44076,0,2164,24556,8.1,1,249,4869,2164
+2023,26955,46619,0,2312,24643,8.6,1,237,5127,2312
+2024,16011,26327,0,1258,14753,7.9,1,133,2859,1258
