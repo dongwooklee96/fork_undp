@@ -6,7 +6,7 @@ const ProjectsPage = () => {
   const projects = [
     {
       id: 1,
-      name: "아프리카 물 공급 프로젝트 분석",
+      name: "그린워싱 탐지 모델 학습 프로젝트",
       description: "아프리카 지역 물 공급 사업의 그린워싱 위험도 분석",
       sdg: "SDG 6",
       status: "분석중",
@@ -179,17 +179,6 @@ const ProjectsPage = () => {
                 <span>완료 예정: {project.endDate}</span>
               </div>
 
-              <div className="mt-4 pt-4 border-t border-gray-200">
-                <button 
-                  className="w-full px-4 py-2 text-sm font-medium text-green-600 hover:bg-green-50 rounded-lg transition-colors"
-                  onClick={(e) => {
-                    e.stopPropagation();
-                    router.get(`/projects/${project.id}/detail`);
-                  }}
-                >
-                  분석 결과 보기
-                </button>
-              </div>
             </div>
           </div>
         ))}
