@@ -1,5 +1,6 @@
 import React from "react";
 import SideLayout from "../components/side_layouts";
+import { router } from "@inertiajs/react";
 
 const ProjectsPage = () => {
   const projects = [
@@ -104,7 +105,8 @@ const ProjectsPage = () => {
         {projects.map((project) => (
           <div
             key={project.id}
-            className="bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow"
+            className="bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow cursor-pointer"
+            onClick={() => router.get(`/projects/${project.id}/detail`)}
           >
             <div className="p-6">
               <div className="flex justify-between items-start mb-4">
@@ -178,7 +180,13 @@ const ProjectsPage = () => {
               </div>
 
               <div className="mt-4 pt-4 border-t border-gray-200">
-                <button className="w-full px-4 py-2 text-sm font-medium text-green-600 hover:bg-green-50 rounded-lg transition-colors">
+                <button 
+                  className="w-full px-4 py-2 text-sm font-medium text-green-600 hover:bg-green-50 rounded-lg transition-colors"
+                  onClick={(e) => {
+                    e.stopPropagation();
+                    router.get(`/projects/${project.id}/detail`);
+                  }}
+                >
                   분석 결과 보기
                 </button>
               </div>

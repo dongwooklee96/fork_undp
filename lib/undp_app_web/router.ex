@@ -41,6 +41,7 @@ defmodule UndpAppWeb.Router do
 
     get "/dashboard", DashboardController, :dashboard
     get "/projects", ProjectsController, :index
+    get "/projects/:id/detail", ProjectDetailController, :index
     get "/analytics", AnalyticsController, :index
 
     get "/", PageController, :home
