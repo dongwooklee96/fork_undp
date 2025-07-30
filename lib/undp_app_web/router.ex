@@ -43,6 +43,7 @@ defmodule UndpAppWeb.Router do
     get "/projects", ProjectsController, :index
     get "/projects/:id/detail", ProjectDetailController, :index
     get "/analytics", AnalyticsController, :index
+    get "/analytics/:id/detail", AnalyticsDetailController, :index
 
     get "/", PageController, :home
   end
