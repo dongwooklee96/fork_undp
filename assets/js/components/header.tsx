@@ -48,10 +48,7 @@ const Header = () => {
               className="h-16 w-auto"
             />
             <div className="flex items-center space-x-2">
-              <span className="text-2xl font-bold text-undp-blue">UNDP</span>
-              <span className="text-2xl font-light text-undp-text">
-                데이터 분석 시스템
-              </span>
+              <span className="text-2xl font-bold text-undp-blue">그린토피아</span>
             </div>
           </Link>
 

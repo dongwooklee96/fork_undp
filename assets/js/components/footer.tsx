@@ -23,7 +23,7 @@ const Footer = () => {
                 className="h-12 w-auto"
               />
               <div>
-                <h5 className="text-xl font-bold">UNDP 데이터 분석 시스템</h5>
+                <h5 className="text-xl font-bold">그린토피아</h5>
                 <p className="text-sm text-white/70">
                   지속가능한 미래를 위한 데이터 분석
                 </p>
