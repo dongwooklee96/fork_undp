@@ -455,6 +455,9 @@ const DashBoardPage = () => {
     <div className="space-y-6">
       <div className="flex justify-between items-center mb-8">
         <h1 className="text-3xl font-bold text-gray-800">🤖 UNDP 그린워싱 탐지 대시보드</h1>
+        <div className="text-sm text-gray-500">
+          마지막 업데이트: 2025-07-28 23:00
+        </div>
       </div>
 
       {/* 그린워싱 위험도 세계지도 */}
