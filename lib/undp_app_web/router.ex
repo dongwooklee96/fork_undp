@@ -34,6 +34,7 @@ defmodule UndpAppWeb.Router do
     pipe_through [:browser, :authenticated]
 
     get "/settings", SettingsController, :index
+    post "/projects/create", ProjectsController, :create
   end
 
   scope "/", UndpAppWeb do
