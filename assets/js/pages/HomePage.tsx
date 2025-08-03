@@ -109,7 +109,7 @@ const HomePage = (props: PageProps) => {
       </section>
 
       {/* Features Section */}
-      <section className="py-24 bg-white relative overflow-hidden">
+      <section className="py-48 bg-white relative overflow-hidden">
         {/* Grid pattern */}
         <div
           className="absolute inset-0 opacity-[0.04]"
@@ -136,7 +136,7 @@ const HomePage = (props: PageProps) => {
             {features.map((feature, index) => (
               <div
                 key={index}
-                className="text-center group p-8 border-2 border-gray-100 rounded-xl hover:border-undp-blue/30 hover:shadow-lg transition-all duration-300"
+                className="text-center group p-12 border-2 border-gray-100 rounded-xl hover:border-undp-blue/30 hover:shadow-lg transition-all duration-300"
               >
                 <div className="inline-flex items-center justify-center w-16 h-16 bg-undp-blue rounded-full mb-6 group-hover:bg-undp-sky transition-colors duration-300">
                   {React.cloneElement(feature.icon as React.ReactElement, {
@@ -156,7 +156,7 @@ const HomePage = (props: PageProps) => {
       </section>
 
       {/* Stats Section */}
-      <section className="py-20 bg-gradient-to-r from-undp-blue via-undp-sky to-undp-blue relative overflow-hidden">
+      <section className="py-48 bg-gradient-to-r from-undp-blue via-undp-sky to-undp-blue relative overflow-hidden">
         {/* Background pattern */}
         <div className="absolute inset-0 opacity-10">
           <div className="absolute top-10 left-10 w-20 h-20 border border-white rounded-full"></div>
@@ -176,7 +176,7 @@ const HomePage = (props: PageProps) => {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            <div className="group text-center bg-white/10 backdrop-blur-sm rounded-2xl p-8 border border-white/20 hover:bg-white/20 transition-all duration-300">
+            <div className="group text-center bg-white/10 backdrop-blur-sm rounded-2xl p-12 border border-white/20 hover:bg-white/20 transition-all duration-300">
               <div className="inline-flex items-center justify-center w-20 h-20 bg-white/20 rounded-full mb-6 group-hover:scale-110 transition-transform duration-300">
                 <Globe className="w-10 h-10 text-white" />
               </div>
@@ -186,12 +186,9 @@ const HomePage = (props: PageProps) => {
               <p className="text-white/90 text-lg font-medium">
                 SDGs 목표 커버리지
               </p>
-              <p className="text-white/70 text-sm mt-2">
-                모든 지속가능발전목표 분석
-              </p>
             </div>
 
-            <div className="group text-center bg-white/10 backdrop-blur-sm rounded-2xl p-8 border border-white/20 hover:bg-white/20 transition-all duration-300">
+            <div className="group text-center bg-white/10 backdrop-blur-sm rounded-2xl p-12 border border-white/20 hover:bg-white/20 transition-all duration-300">
               <div className="inline-flex items-center justify-center w-20 h-20 bg-white/20 rounded-full mb-6 group-hover:scale-110 transition-transform duration-300">
                 <Database className="w-10 h-10 text-white" />
               </div>
@@ -201,12 +198,9 @@ const HomePage = (props: PageProps) => {
               <p className="text-white/90 text-lg font-medium">
                 데이터 소스 연동
               </p>
-              <p className="text-white/70 text-sm mt-2">
-                다양한 글로벌 데이터베이스
-              </p>
             </div>
 
-            <div className="group text-center bg-white/10 backdrop-blur-sm rounded-2xl p-8 border border-white/20 hover:bg-white/20 transition-all duration-300">
+            <div className="group text-center bg-white/10 backdrop-blur-sm rounded-2xl p-12 border border-white/20 hover:bg-white/20 transition-all duration-300">
               <div className="inline-flex items-center justify-center w-20 h-20 bg-white/20 rounded-full mb-6 group-hover:scale-110 transition-transform duration-300">
                 <TrendingUp className="w-10 h-10 text-white" />
               </div>
@@ -214,7 +208,6 @@ const HomePage = (props: PageProps) => {
                 95%
               </div>
               <p className="text-white/90 text-lg font-medium">분석 정확도</p>
-              <p className="text-white/70 text-sm mt-2">AI 기반 정밀 분석</p>
             </div>
           </div>
         </div>
