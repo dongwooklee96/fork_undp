@@ -1,6 +1,7 @@
 defmodule UndpAppWeb.Router do
   use UndpAppWeb, :router
 
+  import Oban.Web.Router
   import UndpAppWeb.UserAuth
 
   pipeline :browser do
@@ -43,6 +44,7 @@ defmodule UndpAppWeb.Router do
     get "/dashboard", DashboardController, :dashboard
     get "/projects", ProjectsController, :index
     get "/projects/:id/detail", ProjectDetailController, :index
+    post "/projects/:id/start_training", ProjectDetailController, :start_training
     get "/analytics", AnalyticsController, :index
     get "/analytics/:id/detail", AnalyticsDetailController, :index
 
@@ -78,6 +80,12 @@ defmodule UndpAppWeb.Router do
 
       live_dashboard "/dashboard", metrics: UndpAppWeb.Telemetry
       forward "/mailbox", Plug.Swoosh.MailboxPreview
+    end
+
+    scope "/" do
+      pipe_through :browser
+
+      oban_dashboard("/oban")
     end
   end
 

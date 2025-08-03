@@ -10,6 +10,7 @@ defmodule UndpApp.Application do
     children = [
       UndpAppWeb.Telemetry,
       UndpApp.Repo,
+      {Oban, Application.fetch_env!(:undp_app, Oban)},
       {DNSCluster, query: Application.get_env(:undp_app, :dns_cluster_query) || :ignore},
       {Phoenix.PubSub, name: UndpApp.PubSub},
       # Start the Finch HTTP client for sending emails

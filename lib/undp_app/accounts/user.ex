@@ -57,7 +57,9 @@ defmodule UndpApp.Accounts.User do
     changeset
     |> validate_required([:nickname])
     |> validate_length(:nickname, min: 2, max: 30)
-    |> validate_format(:nickname, ~r/^[a-zA-Z0-9가-힣_-]+$/, message: "닉네임은 영문, 숫자, 한글, _, - 만 사용 가능합니다")
+    |> validate_format(:nickname, ~r/^[a-zA-Z0-9가-힣_-]+$/,
+      message: "닉네임은 영문, 숫자, 한글, _, - 만 사용 가능합니다"
+    )
     |> maybe_validate_unique_nickname(opts)
   end
 

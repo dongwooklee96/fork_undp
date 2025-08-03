@@ -375,11 +375,11 @@ defmodule UndpApp.Accounts do
       case get_user_by_email_and_password(email, password) do
         %User{} = user ->
           {:ok, user}
+
         nil ->
-          {:error, 
-            changeset
-            |> Ecto.Changeset.add_error(:general, "이메일 또는 비밀번호가 올바르지 않습니다")
-          }
+          {:error,
+           changeset
+           |> Ecto.Changeset.add_error(:general, "이메일 또는 비밀번호가 올바르지 않습니다")}
       end
     else
       {:error, changeset}
