@@ -9,6 +9,7 @@ defmodule UndpAppWeb.UserSocket do
   channel "room:*", UndpAppWeb.RoomChannel
   channel "ml_training:*", UndpAppWeb.MlTrainingChannel
   channel "project:*", UndpAppWeb.ProjectChannel
+  channel "chat:*", UndpAppWeb.ChatChannel
 
   ## Channels
   # Uncomment the following line to define a "room:*" topic

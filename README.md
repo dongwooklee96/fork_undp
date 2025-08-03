@@ -40,6 +40,12 @@ mix ecto.migrate
 mix phx.server
 ```
 
+5. 환경 변수 주입
+```bash
+ANTHROPIC_API_KEY=<user_api_key>
+MOTHERDUCK_TOKEN=<user_token>
+```
+
 또는 Interactive Elixir 환경에서:
 ```bash
 iex -S mix phx.server

@@ -34,7 +34,6 @@ defmodule UndpApp.MixProject do
     [
       {:bcrypt_elixir, "~> 3.0"},
       {:inertia, "~> 2.0"},
-      {:igniter, "~> 0.6", only: [:dev, :test]},
       {:phoenix, "~> 1.7.21"},
       {:phoenix_ecto, "~> 4.5"},
       {:ecto_sql, "~> 3.10"},
@@ -63,6 +62,7 @@ defmodule UndpApp.MixProject do
       {:bandit, "~> 1.5"},
       {:oban, "~> 2.0"},
       {:oban_web, "~> 2.0"},
+      {:langchain, "0.4.0-rc.1"},
       {:igniter, "~> 0.5", only: [:dev]}
     ]
   end
